@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="emp1" class="com.student.model.Employee">
+        <property name="empId" value="201"/>
+        <property name="name" value="Anil"/>
+        <property name="skills">
+            <list>
+                <value>Java</value>
+                <value>Spring</value>
+                <value>Hibernate</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="emp2" class="com.student.model.Employee">
+        <property name="empId" value="202"/>
+        <property name="name" value="Priya"/>
+        <property name="skills">
+            <list>
+                <value>Python</value>
+                <value>Django</value>
+                <value>REST API</value>
+            </list>
+        </property>
+    </bean>
+
+</beans>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student1" class="com.student.model.Student">
+        <property name="id" value="301"/>
+        <property name="name" value="Aakash"/>
+        <property name="marks">
+            <map>
+                <entry key="Maths" value="85"/>
+                <entry key="Physics" value="78"/>
+                <entry key="Chemistry" value="88"/>
+            </map>
+        </property>
+    </bean>
+
+    <bean id="student2" class="com.student.model.Student">
+        <property name="id" value="302"/>
+        <property name="name" value="Lahari"/>
+        <property name="marks">
+            <map>
+                <entry key="Maths" value="92"/>
+                <entry key="Physics" value="90"/>
+                <entry key="Chemistry" value="95"/>
+            </map>
+        </property>
+    </bean>
+
+</beans>
